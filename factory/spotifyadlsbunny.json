@@ -1,0 +1,9 @@
+{
+	"name": "spotifyadlsbunny",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "afe26101-4928-4533-852e-2db077df7a7d",
+		"tenantId": "acfec889-25fd-4873-b8fb-7d59ec7f4815"
+	}
+}
